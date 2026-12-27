@@ -25,7 +25,7 @@ Phial n'est pas signé par un éditeur connu de Windows. SmartScreen peut donc a
 | Souris 5 | Repart de la première potion, après un refill. |
 | F6 | Active ou coupe l'AP Mode. |
 
-Elles se changent dans l'onglet **Soins** et n'agissent que dans la fenêtre du jeu.
+Tu peux mettre n'importe quelle touche du clavier ou bouton de la souris dans l'onglet **Soins**. Elles n'agissent que dans la fenêtre du jeu, et pas pendant que tu écris dans le chat.
 
 **AP Mode** sert dans les Avant-Postes. Un clic droit sur une trapdoor l'ouvre et la potion ne part pas. Avec l'AP Mode, Phial s'accroupit pendant le lancer : la trapdoor ne bouge pas et le soin part.
 
