@@ -12,7 +12,7 @@ Windows 10 ou 11, 64 bits. Rien à installer. Il faut un code d'activation, vend
 
 1. Ouvre `Phial.exe` et accepte la demande d'administrateur. AZ Launcher tourne en administrateur, et sans ce droit Windows bloque les touches de Phial.
 2. Copie ton numéro de PC et envoie-le au vendeur.
-3. Colle le code reçu, puis clique sur **Activer**. Le code marche seulement sur ce PC.
+3. Colle le code reçu, puis clique sur **Activer**. Le code marche seulement sur ce PC. Il faut Internet pour vérifier ton compte.
 4. Suis le tuto. Il montre chaque touche sur ta propre barre.
 
 Phial n'est pas signé par un éditeur connu de Windows. SmartScreen peut donc afficher un avertissement au premier lancement.
@@ -44,6 +44,7 @@ Phial te prévient quand une nouvelle version sort et l'installe si tu cliques s
 
 ## À savoir
 
+- Phial télécharge la liste des comptes suspendus à l'ouverture, puis vérifie chaque minute si elle a changé. Il n'envoie rien sur toi. Sans connexion, il marche encore 3 jours.
 - Beaucoup de serveurs interdisent les macros. Lis le règlement du tien avant de jouer avec Phial.
 - Si tu réinstalles Windows ou changes de carte mère, ton numéro de PC change et il faut un nouveau code.
 - Les images et la police viennent du pack de textures Akashiro et appartiennent à son auteur.
